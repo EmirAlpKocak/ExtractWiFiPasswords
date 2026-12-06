@@ -12,7 +12,7 @@ The logic is simple, it runs netsh wlan show profiles at the background and extr
 
 This program has no GUI, you need to run it from Command Prompt. Directly opening it won't work.
 
-Every line of code are explained in the project file.
+Every line of code is explained in the project file.
 
 ## !! IMPORTANT INFO !!
 
@@ -30,12 +30,12 @@ Requires .NET Framework 4.0.
 
 ## Detection - Blue Team
 
-For detecting this kind of scripts, you can use [Sysinternals Sysmon](learn.microsoft.com/en-us/sysinternals/downloads/sysmon) tool.
+For detecting these kind of scripts, you can use [Sysinternals Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) tool.
 
 Look for:
 
 * **Sysmon Event ID 1 (Process Creation)**
-* **Telemetry Fields:** '`Image`, `CommandLine`, `ParentImage`, `User`
+* **Telemetry Fields:** `Image`, `CommandLine`, `ParentImage`, `User`
 * **Indicator Flag:** `netsh.exe` launched with `wlan` and `key=clear` command line parameters, from an unknown program.
 
 ### Sysmon Configuration Rule
