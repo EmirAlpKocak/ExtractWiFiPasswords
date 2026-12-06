@@ -18,7 +18,7 @@ Every line of code are explained in the project file.
 
 As explained in the code, this will only work on English systems. To make it work on another language, you need to change the "All User Profile" and "Key Content" in the code to your language. For example in German you will use: Profil für alle Benutzer and Schlüsselinhalt. You may also need to change chcp 437 in the code for special characters.
 
-In some versions of Windows, this program may require an elevated CMD window to work. In my case, it didn't reqire on Windows 11 but it did require on Windows 7.
+In some versions of Windows, this program may require an elevated CMD window to work. In my case, it didn't require on Windows 11 but it did require on Windows 7.
 
 If you don't get any output from the program, it can mean that it can't find any profiles or netsh failed at background.
 
